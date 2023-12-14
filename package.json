@@ -4,9 +4,9 @@
   "private": false,
   "description": "A web-5 shopping cart. Own your data with web5 technologies.",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "authors": [
